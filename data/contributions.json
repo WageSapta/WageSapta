@@ -1,11 +1,11 @@
 {
  "user": "WageSapta",
- "fetched_at": "2026-12-20",
+ "fetched_at": "2026-12-21",
  "range": {
   "from": "2025-12-21",
-  "to": "2026-12-20"
+  "to": "2026-12-21"
  },
- "total": 1657,
+ "total": 1749,
  "days": [
   {
    "date": "2025-12-21",
@@ -1819,24 +1819,29 @@
   },
   {
    "date": "2026-12-18",
-   "level": 1,
-   "count": 2
+   "level": 2,
+   "count": 12
   },
   {
    "date": "2026-12-19",
-   "level": 1,
-   "count": 1
+   "level": 4,
+   "count": 35
   },
   {
    "date": "2026-12-20",
-   "level": 1,
-   "count": 3
+   "level": 3,
+   "count": 33
+  },
+  {
+   "date": "2026-12-21",
+   "level": 2,
+   "count": 18
   }
  ],
  "stats": {
-  "current": 54,
-  "longest": 54,
-  "last_active": "2026-12-20",
+  "current": 55,
+  "longest": 55,
+  "last_active": "2026-12-21",
   "best": {
    "date": "2026-01-06",
    "count": 47
@@ -1893,7 +1898,7 @@
   },
   {
    "month": "2026-12",
-   "count": 149
+   "count": 241
   }
  ]
 }
